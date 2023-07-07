@@ -1,4 +1,4 @@
-   ## Estos son algunos ejemplos de implementación de ConnectDap.Lib:
+   ## Estos son algunos ejemplos de implementación de ConnectDap
 
     public class ContextSqlserver : DbSource
     {
